@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Ingredient" format=3 uid="uid://bl8dsoe4m14oa"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_evhe0"]
+
+[resource]
+script = ExtResource("1_evhe0")
+name = "Vodka"
+asset_path = "uid://da8st6rbodme4"
+metadata/_custom_type_script = "uid://q5rypt66gibr"

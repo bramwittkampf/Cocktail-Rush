@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Ingredient" format=3 uid="uid://dyt8wval6gsgw"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_mhx1x"]
+
+[resource]
+script = ExtResource("1_mhx1x")
+name = "Lemonade"
+asset_path = "uid://c53hcppfio1p1"
+metadata/_custom_type_script = "uid://q5rypt66gibr"

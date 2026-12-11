@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Ingredient" format=3 uid="uid://bnqhfs3a01bty"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_lpuo7"]
+
+[resource]
+script = ExtResource("1_lpuo7")
+name = "Orange Juice"
+asset_path = "uid://4eh1tmofflio"
+metadata/_custom_type_script = "uid://q5rypt66gibr"

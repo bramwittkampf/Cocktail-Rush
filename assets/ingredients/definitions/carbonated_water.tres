@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Ingredient" format=3 uid="uid://dbkrk6qrgrb3k"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_w4x8x"]
+
+[resource]
+script = ExtResource("1_w4x8x")
+name = "Carbonated Water"
+asset_path = "uid://dcnb5b21ijsx5"
+metadata/_custom_type_script = "uid://q5rypt66gibr"

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dd6b3l6m6fi01"
-path="res://.godot/imported/prosecco.png-61ddbd533647e7b72f6e2030f48ee8b6.ctex"
+uid="uid://ca5i4rotwejl6"
+path="res://.godot/imported/cranberry_juice.png-89cbc2e55c1457ec0dee0ba88822b930.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/prosecco.png"
-dest_files=["res://.godot/imported/prosecco.png-61ddbd533647e7b72f6e2030f48ee8b6.ctex"]
+source_file="res://assets/ingredients/images/cranberry_juice.png"
+dest_files=["res://.godot/imported/cranberry_juice.png-89cbc2e55c1457ec0dee0ba88822b930.ctex"]
 
 [params]
 

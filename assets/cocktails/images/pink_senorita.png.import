@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8c3tp0crhwo4"
-path="res://.godot/imported/pink_senorita.png-2f38ea3f45022a1e5784e58d49080702.ctex"
+path="res://.godot/imported/pink_senorita.png-eb41a41124bb0c3d18410fa5bd27fd7b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/pink_senorita.png"
-dest_files=["res://.godot/imported/pink_senorita.png-2f38ea3f45022a1e5784e58d49080702.ctex"]
+source_file="res://assets/cocktails/images/pink_senorita.png"
+dest_files=["res://.godot/imported/pink_senorita.png-eb41a41124bb0c3d18410fa5bd27fd7b.ctex"]
 
 [params]
 

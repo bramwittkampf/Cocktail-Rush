@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://capthc75tdsa1"
-path="res://.godot/imported/cherry_fizz.png-250f5a5d9055db22485616c8ac0840be.ctex"
+uid="uid://dftih12nl2vj7"
+path="res://.godot/imported/tequila_sunrise.png-4cd3f3afd2270d4d19a034f163d7515a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/cherry_fizz.png"
-dest_files=["res://.godot/imported/cherry_fizz.png-250f5a5d9055db22485616c8ac0840be.ctex"]
+source_file="res://assets/cocktails/images/tequila_sunrise.png"
+dest_files=["res://.godot/imported/tequila_sunrise.png-4cd3f3afd2270d4d19a034f163d7515a.ctex"]
 
 [params]
 

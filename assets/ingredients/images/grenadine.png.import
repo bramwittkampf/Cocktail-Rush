@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c27g7lbl7iye4"
-path="res://.godot/imported/limoncello_spritz.png-868f73fe5bdefc6cb42e1947afa36b18.ctex"
+uid="uid://bb06d5ismb8g6"
+path="res://.godot/imported/grenadine.png-cabdbba4dfe8b0e57bbfe59a9a76f92a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/limoncello_spritz.png"
-dest_files=["res://.godot/imported/limoncello_spritz.png-868f73fe5bdefc6cb42e1947afa36b18.ctex"]
+source_file="res://assets/ingredients/images/grenadine.png"
+dest_files=["res://.godot/imported/grenadine.png-cabdbba4dfe8b0e57bbfe59a9a76f92a.ctex"]
 
 [params]
 

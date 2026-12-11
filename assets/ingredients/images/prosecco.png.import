@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qcvnwixpog80"
-path="res://.godot/imported/aperol.png-65a5a59a067828f56a5a044798515fd7.ctex"
+uid="uid://dd6b3l6m6fi01"
+path="res://.godot/imported/prosecco.png-3b1d20544caa2574ec5a55b09cfd3c8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/aperol.png"
-dest_files=["res://.godot/imported/aperol.png-65a5a59a067828f56a5a044798515fd7.ctex"]
+source_file="res://assets/ingredients/images/prosecco.png"
+dest_files=["res://.godot/imported/prosecco.png-3b1d20544caa2574ec5a55b09cfd3c8f.ctex"]
 
 [params]
 

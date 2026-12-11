@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ct1bvdakjqx2s"
-path="res://.godot/imported/limoncello.png-a6c8b8cfd30877b889aa74001be3aee7.ctex"
+uid="uid://c53hcppfio1p1"
+path="res://.godot/imported/lemonade.png-9c9469ea7c6250f7df0dd4eb31ec8943.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/limoncello.png"
-dest_files=["res://.godot/imported/limoncello.png-a6c8b8cfd30877b889aa74001be3aee7.ctex"]
+source_file="res://assets/ingredients/images/lemonade.png"
+dest_files=["res://.godot/imported/lemonade.png-9c9469ea7c6250f7df0dd4eb31ec8943.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfah6mj7eun7i"
-path="res://.godot/imported/blue_lagoon.png-752af4e02a91c3183511e1eae099628d.ctex"
+uid="uid://kbme5nr2b8q0"
+path="res://.godot/imported/blue_curacao.png-a4bb0ff38bde91ba5fcafe8876f35e50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/blue_lagoon.png"
-dest_files=["res://.godot/imported/blue_lagoon.png-752af4e02a91c3183511e1eae099628d.ctex"]
+source_file="res://assets/ingredients/images/blue_curacao.png"
+dest_files=["res://.godot/imported/blue_curacao.png-a4bb0ff38bde91ba5fcafe8876f35e50.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ca5i4rotwejl6"
-path="res://.godot/imported/cranberry_juice.png-bb1bc4acd96bef46ec914d39ce41edf5.ctex"
+uid="uid://e0v73j2fwe5h"
+path="res://.godot/imported/cosmopolitan.png-afb55e731858884fbbc1a1ca80b36643.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/cranberry_juice.png"
-dest_files=["res://.godot/imported/cranberry_juice.png-bb1bc4acd96bef46ec914d39ce41edf5.ctex"]
+source_file="res://assets/cocktails/images/cosmopolitan.png"
+dest_files=["res://.godot/imported/cosmopolitan.png-afb55e731858884fbbc1a1ca80b36643.ctex"]
 
 [params]
 

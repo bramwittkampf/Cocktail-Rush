@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://da8st6rbodme4"
-path="res://.godot/imported/vodka.png-c6549e8010a304044c6cc4379e49acd2.ctex"
+uid="uid://dugsdh1qdou4p"
+path="res://.godot/imported/pineapple_juice.png-f041530673622abdc26950e1ca9bd9ae.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/vodka.png"
-dest_files=["res://.godot/imported/vodka.png-c6549e8010a304044c6cc4379e49acd2.ctex"]
+source_file="res://assets/ingredients/images/pineapple_juice.png"
+dest_files=["res://.godot/imported/pineapple_juice.png-f041530673622abdc26950e1ca9bd9ae.ctex"]
 
 [params]
 

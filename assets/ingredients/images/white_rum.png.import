@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gssnyj88oi7j"
-path="res://.godot/imported/aperol_spritz.png-30b02fc73c4e1bf544709573aa671bd9.ctex"
+uid="uid://lfao5ynu2gwk"
+path="res://.godot/imported/white_rum.png-4e75fa4e32865a0b3174f3303d2f8c0c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/aperol_spritz.png"
-dest_files=["res://.godot/imported/aperol_spritz.png-30b02fc73c4e1bf544709573aa671bd9.ctex"]
+source_file="res://assets/ingredients/images/white_rum.png"
+dest_files=["res://.godot/imported/white_rum.png-4e75fa4e32865a0b3174f3303d2f8c0c.ctex"]
 
 [params]
 

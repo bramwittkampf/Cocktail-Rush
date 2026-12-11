@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3i372egvsmxt"
-path="res://.godot/imported/blue_hawaiian.png-18fbe90815da9cd148875009eb278eb4.ctex"
+uid="uid://capthc75tdsa1"
+path="res://.godot/imported/cherry_fizz.png-b64e1a4d34c706d138b0cef4575f9945.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/blue_hawaiian.png"
-dest_files=["res://.godot/imported/blue_hawaiian.png-18fbe90815da9cd148875009eb278eb4.ctex"]
+source_file="res://assets/cocktails/images/cherry_fizz.png"
+dest_files=["res://.godot/imported/cherry_fizz.png-b64e1a4d34c706d138b0cef4575f9945.ctex"]
 
 [params]
 

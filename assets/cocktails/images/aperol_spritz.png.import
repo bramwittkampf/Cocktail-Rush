@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2mjuue5ccwdy"
-path="res://.godot/imported/tropical_pineapple_cherry.png-200f18c9d3f08fe51d3a8f7b73b194b7.ctex"
+uid="uid://gssnyj88oi7j"
+path="res://.godot/imported/aperol_spritz.png-c896cb6867e4ec37fc17b59f17b67c7d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/tropical_pineapple_cherry.png"
-dest_files=["res://.godot/imported/tropical_pineapple_cherry.png-200f18c9d3f08fe51d3a8f7b73b194b7.ctex"]
+source_file="res://assets/cocktails/images/aperol_spritz.png"
+dest_files=["res://.godot/imported/aperol_spritz.png-c896cb6867e4ec37fc17b59f17b67c7d.ctex"]
 
 [params]
 

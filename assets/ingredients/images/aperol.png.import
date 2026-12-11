@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://e0v73j2fwe5h"
-path="res://.godot/imported/cosmopolitan.png-3a0edd40326b37d94939450c826e678a.ctex"
+uid="uid://qcvnwixpog80"
+path="res://.godot/imported/aperol.png-0bcb4dfd6f85b4ea351619645c1fc78f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/cocktails/cosmopolitan.png"
-dest_files=["res://.godot/imported/cosmopolitan.png-3a0edd40326b37d94939450c826e678a.ctex"]
+source_file="res://assets/ingredients/images/aperol.png"
+dest_files=["res://.godot/imported/aperol.png-0bcb4dfd6f85b4ea351619645c1fc78f.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c53hcppfio1p1"
-path="res://.godot/imported/lemonade.png-f920cdded61b23381c29bd2b004d8175.ctex"
+uid="uid://4eh1tmofflio"
+path="res://.godot/imported/orange_juice.png-ce7b0ab1e2f5de97d79cdb313cbbf302.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/lemonade.png"
-dest_files=["res://.godot/imported/lemonade.png-f920cdded61b23381c29bd2b004d8175.ctex"]
+source_file="res://assets/ingredients/images/orange_juice.png"
+dest_files=["res://.godot/imported/orange_juice.png-ce7b0ab1e2f5de97d79cdb313cbbf302.ctex"]
 
 [params]
 

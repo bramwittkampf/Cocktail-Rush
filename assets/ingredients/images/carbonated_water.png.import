@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://lfao5ynu2gwk"
-path="res://.godot/imported/white_rum.png-f7fb5fb9d2b230ce8585bdff25598586.ctex"
+uid="uid://dcnb5b21ijsx5"
+path="res://.godot/imported/carbonated_water.png-34f5de4db58df1d579158944a09a288b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/white_rum.png"
-dest_files=["res://.godot/imported/white_rum.png-f7fb5fb9d2b230ce8585bdff25598586.ctex"]
+source_file="res://assets/ingredients/images/carbonated_water.png"
+dest_files=["res://.godot/imported/carbonated_water.png-34f5de4db58df1d579158944a09a288b.ctex"]
 
 [params]
 

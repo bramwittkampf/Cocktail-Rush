@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3b364k5i7ptg"
-path="res://.godot/imported/tequila.png-a1a1586a3c1ddfdd4b417c80bd3f5553.ctex"
+uid="uid://2mjuue5ccwdy"
+path="res://.godot/imported/tropical_pineapple_cherry.png-2163dec3967b86d256e14c1e578d6156.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/tequila.png"
-dest_files=["res://.godot/imported/tequila.png-a1a1586a3c1ddfdd4b417c80bd3f5553.ctex"]
+source_file="res://assets/cocktails/images/tropical_pineapple_cherry.png"
+dest_files=["res://.godot/imported/tropical_pineapple_cherry.png-2163dec3967b86d256e14c1e578d6156.ctex"]
 
 [params]
 

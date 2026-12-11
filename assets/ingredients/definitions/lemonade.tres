@@ -5,5 +5,5 @@
 [resource]
 script = ExtResource("1_mhx1x")
 name = "Lemonade"
-asset_path = "uid://c53hcppfio1p1"
+image_path = "uid://c53hcppfio1p1"
 metadata/_custom_type_script = "uid://q5rypt66gibr"

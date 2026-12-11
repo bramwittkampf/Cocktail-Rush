@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c27g7lbl7iye4"
-path="res://.godot/imported/limoncello_spritz.png-f823da98f2b221a5dcbb7a8b7c9f3702.ctex"
+uid="uid://ct1bvdakjqx2s"
+path="res://.godot/imported/limoncello_spritz.png-89517d7f583e5f5e1655dabb59dd2b6d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ingredients/images/limoncello_spritz.png"
-dest_files=["res://.godot/imported/limoncello_spritz.png-f823da98f2b221a5dcbb7a8b7c9f3702.ctex"]
+source_file="res://assets/cocktails/images/limoncello_spritz.png"
+dest_files=["res://.godot/imported/limoncello_spritz.png-89517d7f583e5f5e1655dabb59dd2b6d.ctex"]
 
 [params]
 

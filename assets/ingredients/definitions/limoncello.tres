@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="Ingredient" format=3 uid="uid://cfift4bebyuod"]
 
-[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_5qcgk"]
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_n7ire"]
 
 [resource]
-script = ExtResource("1_5qcgk")
-name = "Limoncello Spritz"
+script = ExtResource("1_n7ire")
+name = "Limoncello"
 image_path = "uid://c27g7lbl7iye4"
 metadata/_custom_type_script = "uid://q5rypt66gibr"

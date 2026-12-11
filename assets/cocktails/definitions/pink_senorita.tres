@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://c6vleytns7bn8"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_1qicj"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="2_rwi4w"]
+[ext_resource type="Resource" uid="uid://d1bkede8f71bp" path="res://assets/ingredients/definitions/tequila.tres" id="2_tgje4"]
+[ext_resource type="Resource" uid="uid://qydltneq3y2t" path="res://assets/ingredients/definitions/cranberry_juice.tres" id="3_bwaeb"]
+[ext_resource type="Resource" uid="uid://bqk3ecpma20c6" path="res://assets/ingredients/definitions/grenadine.tres" id="4_pcrlm"]
+[ext_resource type="Resource" uid="uid://dbkrk6qrgrb3k" path="res://assets/ingredients/definitions/carbonated_water.tres" id="5_urc03"]
+
+[resource]
+script = ExtResource("2_rwi4w")
+name = "Pink Senorita"
+image_path = "uid://8c3tp0crhwo4"
+ingredients = Array[ExtResource("1_1qicj")]([ExtResource("2_tgje4"), ExtResource("3_bwaeb"), ExtResource("4_pcrlm"), ExtResource("5_urc03")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

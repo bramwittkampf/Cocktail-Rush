@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://dnxyuncj0jsa8"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_5u4ht"]
+[ext_resource type="Resource" uid="uid://bl8dsoe4m14oa" path="res://assets/ingredients/definitions/vodka.tres" id="2_b0fsb"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="2_sjm3t"]
+[ext_resource type="Resource" uid="uid://bnqhfs3a01bty" path="res://assets/ingredients/definitions/orange_juice.tres" id="3_vpp0u"]
+
+[resource]
+script = ExtResource("2_sjm3t")
+name = "Screwdriver"
+image_path = "uid://ckja5fapb7sgb"
+ingredients = Array[ExtResource("1_5u4ht")]([ExtResource("2_b0fsb"), ExtResource("3_vpp0u")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

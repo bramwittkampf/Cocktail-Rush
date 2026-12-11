@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://bajk1ofvow2u4"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_5l5ss"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="2_56bm6"]
+[ext_resource type="Resource" uid="uid://bl8dsoe4m14oa" path="res://assets/ingredients/definitions/vodka.tres" id="2_86mim"]
+[ext_resource type="Resource" uid="uid://bqk3ecpma20c6" path="res://assets/ingredients/definitions/grenadine.tres" id="3_lb7t1"]
+[ext_resource type="Resource" uid="uid://dbkrk6qrgrb3k" path="res://assets/ingredients/definitions/carbonated_water.tres" id="4_toocu"]
+
+[resource]
+script = ExtResource("2_56bm6")
+name = "Cherry Fizz"
+image_path = "uid://capthc75tdsa1"
+ingredients = Array[ExtResource("1_5l5ss")]([ExtResource("2_86mim"), ExtResource("3_lb7t1"), ExtResource("4_toocu")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

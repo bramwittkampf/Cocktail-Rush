@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://dlofv2qlu8vnn"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_m0e20"]
+[ext_resource type="Resource" uid="uid://bl8dsoe4m14oa" path="res://assets/ingredients/definitions/vodka.tres" id="2_wow2u"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="2_ywfvx"]
+[ext_resource type="Resource" uid="uid://bf52hj2w3q8tm" path="res://assets/ingredients/definitions/blue_curacao.tres" id="3_cejp0"]
+[ext_resource type="Resource" uid="uid://dyt8wval6gsgw" path="res://assets/ingredients/definitions/lemonade.tres" id="4_xvde8"]
+
+[resource]
+script = ExtResource("2_ywfvx")
+name = "Blue Lagoon"
+image_path = "uid://bfah6mj7eun7i"
+ingredients = Array[ExtResource("1_m0e20")]([ExtResource("2_wow2u"), ExtResource("3_cejp0"), ExtResource("4_xvde8")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

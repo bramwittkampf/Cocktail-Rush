@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://s6imuf4qqvwl"]
+
+[ext_resource type="Resource" uid="uid://dboy665boi4gw" path="res://assets/ingredients/definitions/aperol.tres" id="1_q4h3l"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="2_8jjxn"]
+[ext_resource type="Resource" uid="uid://jkakqpe74y3w" path="res://assets/ingredients/definitions/prosecco.tres" id="2_8pwlj"]
+
+[resource]
+script = ExtResource("2_8jjxn")
+name = "Aperol Spritz"
+image_path = "uid://gssnyj88oi7j"
+ingredients = Array[Object]([ExtResource("1_q4h3l"), ExtResource("2_8pwlj")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

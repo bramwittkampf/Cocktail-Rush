@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://b7l20ok5tw8aq"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_dlf03"]
+[ext_resource type="Resource" uid="uid://bgjydxk4c3w3w" path="res://assets/ingredients/definitions/white_rum.tres" id="2_6b0v1"]
+[ext_resource type="Resource" uid="uid://bl8dsoe4m14oa" path="res://assets/ingredients/definitions/vodka.tres" id="3_2xwam"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="3_f0pxn"]
+[ext_resource type="Resource" uid="uid://bf52hj2w3q8tm" path="res://assets/ingredients/definitions/blue_curacao.tres" id="4_4acur"]
+[ext_resource type="Resource" uid="uid://bst057dej21fc" path="res://assets/ingredients/definitions/pineapple_juice.tres" id="5_jaqrw"]
+
+[resource]
+script = ExtResource("3_f0pxn")
+name = "Blue Hawaiian"
+image_path = "uid://d3i372egvsmxt"
+ingredients = Array[ExtResource("1_dlf03")]([ExtResource("2_6b0v1"), ExtResource("3_2xwam"), ExtResource("4_4acur"), ExtResource("5_jaqrw")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

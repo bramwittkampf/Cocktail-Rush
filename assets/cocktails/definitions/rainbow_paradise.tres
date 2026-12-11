@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://cs8utu7qrd0jb"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_fhew3"]
+[ext_resource type="Resource" uid="uid://bgjydxk4c3w3w" path="res://assets/ingredients/definitions/white_rum.tres" id="2_06ru0"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="2_sshj2"]
+[ext_resource type="Resource" uid="uid://bqk3ecpma20c6" path="res://assets/ingredients/definitions/grenadine.tres" id="3_6mswa"]
+[ext_resource type="Resource" uid="uid://bst057dej21fc" path="res://assets/ingredients/definitions/pineapple_juice.tres" id="4_chs4h"]
+[ext_resource type="Resource" uid="uid://bf52hj2w3q8tm" path="res://assets/ingredients/definitions/blue_curacao.tres" id="5_hrtb7"]
+
+[resource]
+script = ExtResource("2_sshj2")
+name = "Rainbow Paradise"
+image_path = "uid://cgog33ww5n7w5"
+ingredients = Array[ExtResource("1_fhew3")]([ExtResource("2_06ru0"), ExtResource("3_6mswa"), ExtResource("4_chs4h"), ExtResource("5_hrtb7")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

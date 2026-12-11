@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Cocktail" format=3 uid="uid://c4p2fg8i0kq7m"]
+
+[ext_resource type="Script" uid="uid://q5rypt66gibr" path="res://ingredient.gd" id="1_jgvn2"]
+[ext_resource type="Resource" uid="uid://cfift4bebyuod" path="res://assets/ingredients/definitions/limoncello.tres" id="2_bbui7"]
+[ext_resource type="Script" uid="uid://2t6rt0uhke2n" path="res://cocktail.gd" id="2_qm8pa"]
+[ext_resource type="Resource" uid="uid://jkakqpe74y3w" path="res://assets/ingredients/definitions/prosecco.tres" id="3_bxone"]
+
+[resource]
+script = ExtResource("2_qm8pa")
+name = "Limoncello Spritz"
+image_path = "uid://ct1bvdakjqx2s"
+ingredients = Array[ExtResource("1_jgvn2")]([ExtResource("2_bbui7"), ExtResource("3_bxone")])
+metadata/_custom_type_script = "uid://2t6rt0uhke2n"

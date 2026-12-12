@@ -23,3 +23,11 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("3_166mq")
 metadata/_custom_type_script = "uid://cjfqppwgbjprk"
+
+[node name="SubmitButton" type="Button" parent="." unique_id=1269098876]
+unique_name_in_owner = true
+offset_left = 21.0
+offset_top = 112.0
+offset_right = 83.0
+offset_bottom = 143.0
+text = "submit"

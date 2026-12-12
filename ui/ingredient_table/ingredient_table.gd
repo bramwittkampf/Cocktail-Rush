@@ -3,19 +3,26 @@ extends GridContainer
 
 const _INGREDIENT_TABLE_ITEM := preload("res://ui/ingredient_table/ingredient_table_item.tscn")
 
-signal ingredient_selected(ingredient: Ingredient)
-
-var _ingredients: Array[Ingredient] = []
+var _table_items: Array[IngredientTableItem] = []
 
 func add_ingredient(ingredient: Ingredient) -> void:
-	_add_item(ingredient)
-	_ingredients.append(ingredient)
+	_table_items.append(_add_item(ingredient))
 
 func get_ingredients() -> Array[Ingredient]:
-	return _ingredients
+	var ingredients: Array[Ingredient] = []
+	for table_item in _table_items:
+		ingredients.append(table_item.ingredient)
+	return ingredients
 
-func _add_item(ingredient: Ingredient) -> void:
+func get_selected_ingredients() -> Array[Ingredient]:
+	var selected_ingredients: Array[Ingredient] = []
+	for table_item in _table_items:
+		if table_item.selected:
+			selected_ingredients.append(table_item.ingredient)
+	return selected_ingredients
+
+func _add_item(ingredient: Ingredient) -> IngredientTableItem:
 	var item: IngredientTableItem = _INGREDIENT_TABLE_ITEM.instantiate()
 	item.ingredient = ingredient
-	item.selected.connect(func(): ingredient_selected.emit(ingredient))
 	add_child(item)
+	return item

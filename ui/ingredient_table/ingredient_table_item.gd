@@ -2,7 +2,7 @@
 class_name IngredientTableItem
 extends Node
 
-signal selected
+var selected: bool = false
 
 @onready var _button = %Button
 @onready var _item_display = %ItemDisplay
@@ -22,4 +22,4 @@ signal selected
 func _ready():
 	_item_display.item = ingredient
 	_item_display.image_size = image_size
-	_button.pressed.connect(func(): selected.emit())
+	_button.pressed.connect(func(): selected = not selected)

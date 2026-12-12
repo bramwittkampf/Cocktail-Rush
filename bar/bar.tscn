@@ -48,11 +48,11 @@ centered = false
 
 [node name="Shelf" type="Sprite2D" parent="Background" unique_id=1879631564]
 z_index = 2
-position = Vector2(77, 50)
+position = Vector2(77, 51)
 texture = ExtResource("4_40tqi")
 centered = false
 
 [node name="Shelf2" type="Sprite2D" parent="Background" unique_id=1428869238]
-position = Vector2(77, 71)
+position = Vector2(77, 72)
 texture = ExtResource("4_40tqi")
 centered = false

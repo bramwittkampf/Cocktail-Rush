@@ -1,7 +1,7 @@
 class_name IngredientTable
 extends GridContainer
 
-const _INGREDIENT_TABLE_ITEM := preload("res://ui/ingredient_table/ingredient_table_entry.tscn")
+const _INGREDIENT_TABLE_ITEM := preload("res://ingredient_table/ingredient_table_entry.tscn")
 
 var _table_entries: Array[IngredientTableEntry] = []
 

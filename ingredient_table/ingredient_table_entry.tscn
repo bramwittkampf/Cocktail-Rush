@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://doadpt4ky70nw"]
 
-[ext_resource type="Script" uid="uid://12ddono0hpqr" path="res://ui/ingredient_table/ingredient_table_entry.gd" id="1_t1ggu"]
+[ext_resource type="Script" uid="uid://12ddono0hpqr" path="res://ingredient_table/ingredient_table_entry.gd" id="1_t1ggu"]
 
 [node name="IngredientTableEntry" type="MarginContainer" unique_id=692299624]
 offset_right = 8.0

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cjcnfg1lvets2"]
+
+[ext_resource type="Script" uid="uid://bwmddilny6t0s" path="res://bar/bar.gd" id="1_045cd"]
+[ext_resource type="Script" uid="uid://ibym2ht2ax15" path="res://ingredient_table/ingredient_table.gd" id="2_166mq"]
+[ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://bar/cocktail_queue_display.gd" id="3_166mq"]
+[ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
+
+[node name="Bar" type="Node2D" unique_id=387816035]
+script = ExtResource("1_045cd")
+
+[node name="IngredientTable" type="GridContainer" parent="." unique_id=1260911879]
+unique_name_in_owner = true
+z_index = 100
+offset_left = 63.0
+offset_top = 39.0
+offset_right = 63.0
+offset_bottom = 39.0
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 7
+script = ExtResource("2_166mq")
+
+[node name="CocktailQueueDisplay" type="HBoxContainer" parent="." unique_id=1572492630]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_166mq")
+metadata/_custom_type_script = "uid://cjfqppwgbjprk"
+
+[node name="SubmitButton" type="Button" parent="." unique_id=1269098876]
+unique_name_in_owner = true
+offset_left = 21.0
+offset_top = 112.0
+offset_right = 83.0
+offset_bottom = 143.0
+text = "submit"
+
+[node name="Shelf" type="Sprite2D" parent="." unique_id=1879631564]
+position = Vector2(62, 50)
+texture = ExtResource("4_40tqi")
+centered = false

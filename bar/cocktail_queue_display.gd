@@ -1,7 +1,7 @@
 class_name CocktailQueueDisplay
 extends HBoxContainer
 
-const _ITEM_DISPLAY := preload("res://ui/item_display.tscn")
+const _ITEM_DISPLAY := preload("res://item_display.tscn")
 
 var _cocktail_displays: Array[ItemDisplay] = []
 

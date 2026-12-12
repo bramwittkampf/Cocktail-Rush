@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://blll7y0htdipr"]
 
-[ext_resource type="Script" uid="uid://q6jctspl7a1h" path="res://ui/item_display.gd" id="1_i7hfv"]
+[ext_resource type="Script" uid="uid://q6jctspl7a1h" path="res://item_display.gd" id="1_i7hfv"]
 
 [node name="ItemDisplay" type="VBoxContainer" unique_id=372400806]
 offset_right = 143.0

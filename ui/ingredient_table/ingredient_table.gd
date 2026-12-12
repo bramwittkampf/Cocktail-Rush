@@ -5,8 +5,14 @@ const _INGREDIENT_TABLE_ITEM := preload("res://ui/ingredient_table/ingredient_ta
 
 signal ingredient_selected(ingredient: Ingredient)
 
+var _ingredients: Array[Ingredient] = []
+
 func add_ingredient(ingredient: Ingredient) -> void:
 	_add_item(ingredient)
+	_ingredients.append(ingredient)
+
+func get_ingredients() -> Array[Ingredient]:
+	return _ingredients
 
 func _add_item(ingredient: Ingredient) -> void:
 	var item: IngredientTableItem = _INGREDIENT_TABLE_ITEM.instantiate()

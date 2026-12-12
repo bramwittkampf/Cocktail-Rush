@@ -1,26 +1,26 @@
 class_name CocktailQueueDisplay
 extends HBoxContainer
 
-const _ITEM_DISPLAY := preload("res://item_display.tscn")
+const _COCKTAIL_QUEUE_DISPLAY_ENTRY := preload("res://bar/cocktail_queue_display_entry.tscn")
 
-var _cocktail_displays: Array[ItemDisplay] = []
+var _entries: Array[CocktailQueueDisplayEntry] = []
 
 func update_queue(cocktail_queue: Array[Cocktail]):
-	var _cocktail_displays_max_index = _cocktail_displays.size() - 1
+	var _entries_max_index = _entries.size() - 1
 	for index in range(cocktail_queue.size()):
 		var cocktail = cocktail_queue[index]
-		if _cocktail_displays_max_index < index:
-			add_cocktail_display(cocktail)
+		if _entries_max_index < index:
+			add_entry(cocktail)
 		else:
-			_cocktail_displays[index].item = cocktail
+			_entries[index].cocktail = cocktail
 	 
-	if cocktail_queue.size() < _cocktail_displays.size():
-		for index in range(cocktail_queue.size(), _cocktail_displays.size()):
-			_cocktail_displays.pop_at(index).queue_free()
+	if cocktail_queue.size() < _entries.size():
+		for index in range(cocktail_queue.size(), _entries.size()):
+			_entries.pop_at(index).queue_free()
 
-func add_cocktail_display(cocktail: Cocktail) -> void:
-	var display = _ITEM_DISPLAY.instantiate()
-	display.item = cocktail
+func add_entry(cocktail: Cocktail) -> void:
+	var entry = _COCKTAIL_QUEUE_DISPLAY_ENTRY.instantiate()
+	entry.cocktail = cocktail
 	
-	_cocktail_displays.append(display)
-	add_child(display)
+	_entries.append(entry)
+	add_child(entry)

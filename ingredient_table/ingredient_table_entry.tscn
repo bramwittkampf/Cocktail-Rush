@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://doadpt4ky70nw"]
 
-[ext_resource type="Script" uid="uid://12ddono0hpqr" path="res://ingredient_table/ingredient_table_entry.gd" id="1_t1ggu"]
+[ext_resource type="Script" uid="uid://12ddono0hpqr" path="res://ingredient_table/ingredient_table_entry.gd" id="1_kidt6"]
 
 [node name="IngredientTableEntry" type="MarginContainer" unique_id=692299624]
 offset_right = 8.0
 offset_bottom = 27.0
-script = ExtResource("1_t1ggu")
+script = ExtResource("1_kidt6")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=856807747]
 unique_name_in_owner = true

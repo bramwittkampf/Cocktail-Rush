@@ -1,6 +1,6 @@
 @tool
-class_name IngredientDisplay
-extends Control
+class_name ItemDisplay
+extends VBoxContainer
 
 @onready var _image = %Image
 @onready var _name = %Name
@@ -11,9 +11,9 @@ extends Control
 		if is_node_ready():
 			_update_image_size()
 
-@export var ingredient: Ingredient:
+@export var item: Item:
 	set(value):
-		ingredient = value
+		item = value
 		if is_node_ready():
 			_update_display()
 
@@ -22,12 +22,12 @@ func _ready():
 	_update_display()
 
 func _update_display():
-	if ingredient != null:
-		_image.texture = load(ingredient.image_path)
-		_name.text = ingredient.name
+	if item != null:
+		_image.texture = load(item.image_path)
+		_name.text = item.name
 	else:
-		_image.texture = null
 		_name.text = ""
+		_image.texture = null
 
 func _update_image_size():
 	_image.custom_minimum_size = image_size

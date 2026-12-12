@@ -6,7 +6,13 @@ const _INGREDIENT_TABLE_ITEM := preload("res://ingredient_table/ingredient_table
 var _table_entries: Array[IngredientTableEntry] = []
 
 func add_ingredient(ingredient: Ingredient) -> void:
-	_table_entries.append(_add_entry(ingredient))
+	var entry: IngredientTableEntry = _INGREDIENT_TABLE_ITEM.instantiate()
+	entry.ingredient = ingredient
+	if _table_entries.size() < columns:
+		entry.z_index = 3
+		# make entry 
+	add_child(entry)
+	_table_entries.append(entry)
 
 func get_ingredients() -> Array[Ingredient]:
 	var ingredients: Array[Ingredient] = []
@@ -20,9 +26,3 @@ func get_selected_ingredients() -> Array[Ingredient]:
 		if table_entry.selected:
 			selected_ingredients.append(table_entry.ingredient)
 	return selected_ingredients
-
-func _add_entry(ingredient: Ingredient) -> IngredientTableEntry:
-	var item: IngredientTableEntry = _INGREDIENT_TABLE_ITEM.instantiate()
-	item.ingredient = ingredient
-	add_child(item)
-	return item

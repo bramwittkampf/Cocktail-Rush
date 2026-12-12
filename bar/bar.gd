@@ -1,6 +1,6 @@
 extends Node2D
 
-const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2]
+const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3,3,4]
 
 var _cocktail_pool: Array[Cocktail]
 var _cocktail_orders: Array[Cocktail]
@@ -13,6 +13,9 @@ var _cocktail_order_amount: int
 func _ready():
 	_submit_button.pressed.connect(func(): _sumbit_cocktail(Cocktail.get_cocktail_from_ingredients(_ingredient_table.get_selected_ingredients())))
 	
+	_expand_cocktail_pool()
+	_expand_cocktail_pool()
+	_expand_cocktail_pool()
 	_expand_cocktail_pool()
 	_expand_cocktail_pool()
 	_cocktail_order_amount = 5

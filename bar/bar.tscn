@@ -14,11 +14,11 @@ script = ExtResource("1_045cd")
 unique_name_in_owner = true
 z_index = 1
 offset_left = 78.0
-offset_top = 40.0
+offset_top = 39.0
 offset_right = 78.0
-offset_bottom = 40.0
+offset_bottom = 39.0
 theme_override_constants/h_separation = 0
-theme_override_constants/v_separation = 5
+theme_override_constants/v_separation = 3
 columns = 7
 script = ExtResource("2_166mq")
 

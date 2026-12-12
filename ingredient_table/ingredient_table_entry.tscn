@@ -1,9 +1,20 @@
 [gd_scene format=3 uid="uid://doadpt4ky70nw"]
 
 [ext_resource type="Script" uid="uid://12ddono0hpqr" path="res://ingredient_table/ingredient_table_entry.gd" id="1_kidt6"]
+[ext_resource type="Shader" uid="uid://dov68rae4uw67" path="res://assets/outline.gdshader" id="2_fbbfa"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kidt6"]
+shader = ExtResource("2_fbbfa")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/width = 0.0
+shader_parameter/pattern = 0
+shader_parameter/inside = false
+shader_parameter/add_margins = false
+shader_parameter/number_of_images = Vector2(1, 1)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kidt6"]
 region = Rect2(2, 0, 12, 0)
+filter_clip = true
 
 [node name="IngredientTableEntry" type="MarginContainer" unique_id=692299624]
 offset_right = 12.0
@@ -12,6 +23,7 @@ script = ExtResource("1_kidt6")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=856807747]
 unique_name_in_owner = true
+material = SubResource("ShaderMaterial_kidt6")
 layout_mode = 2
 offset_transform_enabled = true
 texture = SubResource("AtlasTexture_kidt6")

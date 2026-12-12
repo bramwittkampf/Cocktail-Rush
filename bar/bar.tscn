@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://ibym2ht2ax15" path="res://ingredient_table/ingredient_table.gd" id="2_166mq"]
 [ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://bar/cocktail_orders_display.gd" id="3_166mq"]
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
+[ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]
 
 [node name="Bar" type="Node2D" unique_id=387816035]
 script = ExtResource("1_045cd")
@@ -11,9 +12,9 @@ script = ExtResource("1_045cd")
 [node name="IngredientTable" type="GridContainer" parent="." unique_id=1260911879]
 unique_name_in_owner = true
 z_index = 1
-offset_left = 78.0
+offset_left = 77.0
 offset_top = 39.0
-offset_right = 78.0
+offset_right = 77.0
 offset_bottom = 39.0
 theme_override_constants/h_separation = 0
 theme_override_constants/v_separation = 5
@@ -22,6 +23,7 @@ script = ExtResource("2_166mq")
 
 [node name="CocktailOrdersDisplay" type="HBoxContainer" parent="." unique_id=1572492630]
 unique_name_in_owner = true
+z_index = 10
 offset_left = 92.0
 offset_top = 70.0
 offset_right = 132.0
@@ -39,13 +41,18 @@ text = "submit"
 
 [node name="Background" type="Node" parent="." unique_id=1148085977]
 
+[node name="Background" type="Sprite2D" parent="Background" unique_id=1935322459]
+modulate = Color(0.8346142, 0.83461434, 0.83461404, 1)
+texture = ExtResource("5_ajwn6")
+centered = false
+
 [node name="Shelf" type="Sprite2D" parent="Background" unique_id=1879631564]
 z_index = 2
-position = Vector2(77, 50)
+position = Vector2(76, 50)
 texture = ExtResource("4_40tqi")
 centered = false
 
 [node name="Shelf2" type="Sprite2D" parent="Background" unique_id=1428869238]
-position = Vector2(77, 71)
+position = Vector2(76, 71)
 texture = ExtResource("4_40tqi")
 centered = false

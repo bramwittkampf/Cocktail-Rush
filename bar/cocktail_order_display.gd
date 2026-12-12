@@ -1,4 +1,4 @@
-class_name CocktailQueueDisplayEntry
+class_name CocktailOrderDisplay
 extends Node
 
 @onready var _texture_rect := %TextureRect

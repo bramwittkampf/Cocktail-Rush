@@ -1,13 +1,13 @@
 extends Node2D
 
-const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,3]
+const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2]
 
 var _cocktail_pool: Array[Cocktail]
-var _cocktail_queue: Array[Cocktail]
-var _cocktail_queue_size: int
+var _cocktail_orders: Array[Cocktail]
+var _cocktail_order_amount: int
 
 @onready var _ingredient_table := %IngredientTable
-@onready var _cocktail_queue_display := %CocktailQueueDisplay
+@onready var _cocktail_orders_display := %CocktailOrdersDisplay
 @onready var _submit_button := %SubmitButton
 
 func _ready():
@@ -15,18 +15,20 @@ func _ready():
 	
 	_expand_cocktail_pool()
 	_expand_cocktail_pool()
-	_cocktail_queue_size = 5
-	_fill_cocktail_queue()
-	_cocktail_queue_display.update_queue(_cocktail_queue)
+	_cocktail_order_amount = 5
+	_populate_cocktail_orders()
+	_cocktail_orders_display.update_orders(_cocktail_orders)
 
 func _sumbit_cocktail(cocktail: Cocktail):
-	if _cocktail_queue.is_empty(): return
+	if _cocktail_orders.is_empty(): return
 	
-	var current_cocktail = _cocktail_queue[0]
-	if current_cocktail == cocktail:
-		_resolve_cocktail()
+	var index = _cocktail_orders.find(cocktail)
+	if index != -1:
+		_remove_cocktail_order(index)
+		# give feedback to player
 	else:
-		print("wrong cocktail") # add failing mechanic here
+		# give feedback to player
+		pass
 
 func _expand_cocktail_pool() -> Cocktail:
 	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_cocktail_pool.size()]
@@ -43,13 +45,13 @@ func _add_cocktail_to_pool(cocktail: Cocktail):
 		if not ingredient_table_ingredients.has(ingredient):
 			_ingredient_table.add_ingredient(ingredient)
 
-func _resolve_cocktail():
-	_cocktail_queue.pop_front()
-	_fill_cocktail_queue()
-	_cocktail_queue_display.update_queue(_cocktail_queue)
+func _remove_cocktail_order(index: int) -> void:
+	_cocktail_orders.remove_at(index)
+	_populate_cocktail_orders()
+	_cocktail_orders_display.update_orders(_cocktail_orders)
 
-func _fill_cocktail_queue():
-	var missing_cocktail_amount = _cocktail_queue_size - _cocktail_queue.size()
-	if missing_cocktail_amount <= 0: return
-	for i in range(missing_cocktail_amount):
-		_cocktail_queue.append(_cocktail_pool.pick_random())
+func _populate_cocktail_orders():
+	var missing_orders = _cocktail_order_amount - _cocktail_orders.size()
+	if missing_orders <= 0: return
+	for i in range(missing_orders):
+		_cocktail_orders.append(_cocktail_pool.pick_random())

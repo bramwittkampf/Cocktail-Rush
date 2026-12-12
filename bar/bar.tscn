@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bwmddilny6t0s" path="res://bar/bar.gd" id="1_045cd"]
 [ext_resource type="Script" uid="uid://ibym2ht2ax15" path="res://ingredient_table/ingredient_table.gd" id="2_166mq"]
-[ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://bar/cocktail_queue_display.gd" id="3_166mq"]
+[ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://bar/cocktail_orders_display.gd" id="3_166mq"]
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
 
 [node name="Bar" type="Node2D" unique_id=387816035]
@@ -20,7 +20,7 @@ theme_override_constants/v_separation = 0
 columns = 7
 script = ExtResource("2_166mq")
 
-[node name="CocktailQueueDisplay" type="HBoxContainer" parent="." unique_id=1572492630]
+[node name="CocktailOrdersDisplay" type="HBoxContainer" parent="." unique_id=1572492630]
 unique_name_in_owner = true
 offset_left = 92.0
 offset_top = 70.0

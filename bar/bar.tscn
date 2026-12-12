@@ -44,22 +44,21 @@ text = "submit"
 
 [node name="Bar" type="Sprite2D" parent="Background" unique_id=895432425]
 z_index = 2
-position = Vector2(69, 98)
+position = Vector2(69, 93)
 texture = ExtResource("4_a7gu8")
 centered = false
 
 [node name="Background" type="Sprite2D" parent="Background" unique_id=1935322459]
-modulate = Color(0.8346142, 0.83461434, 0.83461404, 1)
 texture = ExtResource("5_ajwn6")
 centered = false
 
 [node name="Shelf" type="Sprite2D" parent="Background" unique_id=1879631564]
 z_index = 2
-position = Vector2(77, 51)
+position = Vector2(77, 49)
 texture = ExtResource("4_40tqi")
 centered = false
 
 [node name="Shelf2" type="Sprite2D" parent="Background" unique_id=1428869238]
-position = Vector2(77, 72)
+position = Vector2(77, 70)
 texture = ExtResource("4_40tqi")
 centered = false

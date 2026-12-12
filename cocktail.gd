@@ -28,6 +28,6 @@ static func get_cocktail_from_ingredients(ingredients: Array[Ingredient]) -> Coc
 static func _do_ingredients_match(a: Array[Ingredient], b: Array[Ingredient]):
 	var copy_a = a.duplicate()
 	var copy_b = b.duplicate()
-	a.sort()
-	b.sort()
+	copy_a.sort()
+	copy_b.sort()
 	return a == b

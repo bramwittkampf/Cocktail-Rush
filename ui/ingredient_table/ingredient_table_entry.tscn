@@ -9,6 +9,7 @@ script = ExtResource("1_t1ggu")
 
 [node name="Button" type="Button" parent="." unique_id=189895549]
 unique_name_in_owner = true
+self_modulate = Color(1, 1, 1, 0)
 layout_mode = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1881587303]

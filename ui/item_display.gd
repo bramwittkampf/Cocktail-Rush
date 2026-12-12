@@ -17,6 +17,14 @@ extends VBoxContainer
 		if is_node_ready():
 			_update_display()
 
+var lift_image: bool = false:
+	set(value):
+		lift_image = value
+		if lift_image:
+			_image.offset_transform_position.y = -_image.size.y/3
+		else:
+			_image.offset_transform_position.y = 0
+
 func _ready():
 	_update_image_size()
 	_update_display()

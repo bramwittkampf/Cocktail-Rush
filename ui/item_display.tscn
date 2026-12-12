@@ -13,6 +13,7 @@ layout_mode = 2
 [node name="Image" type="TextureRect" parent="AspectRatioContainer" unique_id=203694083]
 unique_name_in_owner = true
 layout_mode = 2
+offset_transform_enabled = true
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=971515569]
 layout_mode = 2

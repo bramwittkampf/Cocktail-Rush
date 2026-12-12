@@ -22,4 +22,10 @@ var selected: bool = false
 func _ready():
 	_item_display.item = ingredient
 	_item_display.image_size = image_size
-	_button.pressed.connect(func(): selected = not selected)
+	_button.pressed.connect(func(): 
+		selected = not selected
+		_item_display.lift_image = selected
+	)
+
+func _update_image_lift():
+	_item_display.lift_image = true

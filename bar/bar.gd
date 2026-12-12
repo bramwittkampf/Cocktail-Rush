@@ -1,13 +1,21 @@
 extends Node2D
 
-const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,3,3,4]
+const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,3]
 
 var _cocktail_pool: Array[Cocktail]
+var _cocktail_queue: Array[Cocktail]
+
+var _cocktail_queue_size: int
 
 @onready var _ingredient_table := %IngredientTable
+@onready var _cocktail_queue_display := %CocktailQueueDisplay
 
 func _ready():
 	_expand_cocktail_pool()
+	_expand_cocktail_pool()
+	_cocktail_queue_size = 5
+	_fill_cocktail_queue()
+	_cocktail_queue_display.update_queue(_cocktail_queue)
 
 func _expand_cocktail_pool() -> Cocktail:
 	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_cocktail_pool.size()]
@@ -23,3 +31,14 @@ func _add_cocktail_to_pool(cocktail: Cocktail):
 	for ingredient in cocktail.ingredients:
 		if not ingredient_table_ingredients.has(ingredient):
 			_ingredient_table.add_ingredient(ingredient)
+
+func _resolve_cocktail():
+	_cocktail_queue.pop_front()
+	_fill_cocktail_queue()
+	_cocktail_queue_display.update_queue(_cocktail_queue)
+
+func _fill_cocktail_queue():
+	var missing_cocktail_amount = _cocktail_queue_size - _cocktail_queue.size()
+	if missing_cocktail_amount <= 0: return
+	for i in range(missing_cocktail_amount):
+		_cocktail_queue.append(_cocktail_pool.pick_random())

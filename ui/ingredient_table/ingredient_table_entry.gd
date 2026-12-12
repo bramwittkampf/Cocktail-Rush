@@ -5,20 +5,23 @@ extends Node
 var selected: bool = false
 
 @onready var _button = %Button
-@onready var _item_display = %ItemDisplay
+@onready var _texture_rect = %TextureRect
 
 @export var ingredient: Ingredient:
 	set(value):
 		ingredient = value
 		if is_node_ready():
-			_item_display.item = ingredient
+			_update_image()
 
 func _ready():
-	_item_display.item = ingredient
+	_update_image()
 	_button.pressed.connect(func(): 
 		selected = not selected
-		_item_display.lift_image = selected
+		if selected:
+			_texture_rect.offset_transform_position.y = -3
+		else:
+			_texture_rect.offset_transform_position.y = 0
 	)
 
-func _update_image_lift():
-	_item_display.lift_image = true
+func _update_image() -> void:
+	_texture_rect.texture = load(ingredient.image_path)

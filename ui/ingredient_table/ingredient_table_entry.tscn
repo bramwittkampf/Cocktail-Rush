@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://doadpt4ky70nw"]
 
 [ext_resource type="Script" uid="uid://12ddono0hpqr" path="res://ui/ingredient_table/ingredient_table_entry.gd" id="1_t1ggu"]
-[ext_resource type="PackedScene" uid="uid://blll7y0htdipr" path="res://ui/item_display.tscn" id="2_mekil"]
 
 [node name="IngredientTableEntry" type="MarginContainer" unique_id=692299624]
 offset_right = 8.0
@@ -20,6 +19,7 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="ItemDisplay" parent="MarginContainer" unique_id=372400806 instance=ExtResource("2_mekil")]
+[node name="TextureRect" type="TextureRect" parent="MarginContainer" unique_id=856807747]
 unique_name_in_owner = true
 layout_mode = 2
+offset_transform_enabled = true

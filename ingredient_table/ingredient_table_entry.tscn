@@ -2,15 +2,19 @@
 
 [ext_resource type="Script" uid="uid://12ddono0hpqr" path="res://ingredient_table/ingredient_table_entry.gd" id="1_kidt6"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_kidt6"]
+region = Rect2(2, 0, 12, 0)
+
 [node name="IngredientTableEntry" type="MarginContainer" unique_id=692299624]
-offset_right = 8.0
-offset_bottom = 27.0
+offset_right = 12.0
+offset_bottom = 8.0
 script = ExtResource("1_kidt6")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=856807747]
 unique_name_in_owner = true
 layout_mode = 2
 offset_transform_enabled = true
+texture = SubResource("AtlasTexture_kidt6")
 
 [node name="Button" type="Button" parent="." unique_id=189895549]
 unique_name_in_owner = true

@@ -14,6 +14,7 @@ var selected: bool = false
 			_update_image()
 
 func _ready():
+	_texture_rect.texture = _texture_rect.texture.duplicate()
 	_update_image()
 	_button.pressed.connect(func(): 
 		selected = not selected
@@ -24,4 +25,4 @@ func _ready():
 	)
 
 func _update_image() -> void:
-	_texture_rect.texture = load(ingredient.image_path)
+	_texture_rect.texture.atlas = load(ingredient.image_path)

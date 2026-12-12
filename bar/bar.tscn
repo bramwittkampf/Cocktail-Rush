@@ -11,9 +11,9 @@ script = ExtResource("1_045cd")
 [node name="IngredientTable" type="GridContainer" parent="." unique_id=1260911879]
 unique_name_in_owner = true
 z_index = 100
-offset_left = 63.0
+offset_left = 78.0
 offset_top = 39.0
-offset_right = 63.0
+offset_right = 78.0
 offset_bottom = 39.0
 theme_override_constants/h_separation = 0
 theme_override_constants/v_separation = 0
@@ -38,6 +38,6 @@ offset_bottom = 143.0
 text = "submit"
 
 [node name="Shelf" type="Sprite2D" parent="." unique_id=1879631564]
-position = Vector2(62, 50)
+position = Vector2(77, 50)
 texture = ExtResource("4_40tqi")
 centered = false

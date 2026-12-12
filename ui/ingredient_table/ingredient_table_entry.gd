@@ -1,5 +1,5 @@
 @tool
-class_name IngredientTableItem
+class_name IngredientTableEntry
 extends Node
 
 var selected: bool = false

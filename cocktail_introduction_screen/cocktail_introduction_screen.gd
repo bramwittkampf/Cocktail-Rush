@@ -1,5 +1,5 @@
 class_name CocktailIntroductionScreen
-extends MarginContainer
+extends CenterContainer
 
 const PLUS_SIGN_IMAGE = preload("res://assets/+.png")
 const EQUAL_SIGN_IMAGE = preload("res://assets/=.png")

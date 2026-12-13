@@ -5,4 +5,4 @@ static func do_ingredients_match(a: Array[Ingredient], b: Array[Ingredient]):
 	var copy_b = b.duplicate()
 	copy_a.sort()
 	copy_b.sort()
-	return a == b
+	return copy_a == copy_b

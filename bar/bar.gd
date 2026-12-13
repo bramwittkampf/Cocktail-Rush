@@ -34,12 +34,17 @@ func _ready():
 	start_day()
 
 func _process(delta: float) -> void:
+	var is_time_low := false
 	for order in _orders:
 		var timer = order.timer
 		if not timer.is_stopped():
 			if timer.time_left < LOW_TIME_THRESHOLD:
-				if not _low_time_sound.playing:
-					_low_time_sound.play()
+				is_time_low = true
+				break
+	if not _low_time_sound.playing and is_time_low:
+		_low_time_sound.play()
+	elif _low_time_sound.playing and not is_time_low:
+		_low_time_sound.stop()
 
 func start_day() -> void:
 	# add a win screen after a set amount of days

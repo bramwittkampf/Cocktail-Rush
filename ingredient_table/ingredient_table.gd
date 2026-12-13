@@ -26,3 +26,7 @@ func get_selected_ingredients() -> Array[Ingredient]:
 		if table_entry.selected:
 			selected_ingredients.append(table_entry.ingredient)
 	return selected_ingredients
+
+func unselect_all() -> void:
+	for entry in _table_entries:
+		entry.selected = false

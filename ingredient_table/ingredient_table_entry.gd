@@ -2,7 +2,13 @@
 class_name IngredientTableEntry
 extends Node
 
-var selected: bool = false
+var selected: bool = false:
+	set(value):
+		selected = value
+		if selected:
+			_texture_rect.offset_transform_position.y = -3
+		else:
+			_texture_rect.offset_transform_position.y = 0
 
 @onready var _button = %Button
 @onready var _texture_rect = %TextureRect
@@ -21,10 +27,6 @@ func _ready():
 	_update_image()
 	_button.pressed.connect(func(): 
 		selected = not selected
-		if selected:
-			_texture_rect.offset_transform_position.y = -3
-		else:
-			_texture_rect.offset_transform_position.y = 0
 	)
 	_button.mouse_entered.connect(_on_button_mouse_entered)
 	_button.mouse_exited.connect(_on_button_mouse_exited)

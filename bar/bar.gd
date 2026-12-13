@@ -32,6 +32,7 @@ func _order_selected(order: Order) -> void:
 		_fullfill_order(order)
 	else:
 		pass # give feedback to player
+	_ingredient_table.unselect_all()
 
 func _fullfill_order(order: Order) -> void:
 	_orders_fullfilled += 1

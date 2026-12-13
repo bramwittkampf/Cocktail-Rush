@@ -17,13 +17,15 @@ var _orders_fullfilled: int = 0
 @onready var _mistake_sound := %MistakeSound
 @onready var _drinking_sound := %DrinkingSound
 @onready var _timers := %Timers
+@onready var _game_over_graffiti := %GameOverGraffiti
+@onready var _darkness_overlay := %DarknessOverlay
 
 func _ready():
 	_cocktail_orders_display.order_selected.connect(_order_selected)
 	for order in _orders:
 		_timers.add_child(order.timer)
 		order.timer.timeout.connect(func(): 
-			print("failed") # add failure
+			_game_over()
 		)
 	
 	start_day()
@@ -90,3 +92,11 @@ func _introduce_cocktail(cocktail: Cocktail) -> void:
 	_cocktail_introduction_screen.cocktail = cocktail
 	_cocktail_introduction_screen.visible = true
 	await _cocktail_introduction_screen.closed
+
+func _game_over() -> void:
+	for order in _orders:
+		order.timer.stop()
+	_game_over_graffiti.visible = true
+	_darkness_overlay.visible = true
+	_ingredient_table.visible = false
+	_cocktail_orders_display.visible = false

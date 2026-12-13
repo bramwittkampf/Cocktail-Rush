@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
 [ext_resource type="Texture2D" uid="uid://bkkss7b7i2c5g" path="res://assets/bar.png" id="4_a7gu8"]
 [ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]
+[ext_resource type="Texture2D" uid="uid://3yg7ejickrrm" path="res://assets/game_over_graffiti.png" id="6_psn7g"]
 [ext_resource type="Texture2D" uid="uid://cjxeht1vfeu00" path="res://assets/stool.png" id="7_nngoq"]
 [ext_resource type="AudioStream" uid="uid://cxsnis8jo67er" path="res://assets/drinking.mp3" id="9_ruw3y"]
 
@@ -55,6 +56,13 @@ position = Vector2(140, 102)
 texture = ExtResource("7_nngoq")
 centered = false
 
+[node name="GameOverGraffiti" type="Sprite2D" parent="Background" unique_id=1776684912]
+unique_name_in_owner = true
+visible = false
+position = Vector2(20, 37)
+texture = ExtResource("6_psn7g")
+centered = false
+
 [node name="IngredientTable" type="GridContainer" parent="." unique_id=1260911879]
 unique_name_in_owner = true
 z_index = 1
@@ -96,3 +104,11 @@ volume_db = -13.0
 
 [node name="Timers" type="Node" parent="." unique_id=1195844945]
 unique_name_in_owner = true
+
+[node name="DarknessOverlay" type="ColorRect" parent="." unique_id=1401733062]
+unique_name_in_owner = true
+visible = false
+z_index = 100
+offset_right = 240.0
+offset_bottom = 135.0
+color = Color(0, 0, 0, 0.65882355)

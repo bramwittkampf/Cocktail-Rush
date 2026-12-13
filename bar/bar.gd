@@ -1,12 +1,12 @@
 class_name Bar
 extends Node2D
 
-const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3]
-
 const _ORDERS_AT_A_TIME: int = 3
-const _ORDERS_PER_DAY: int = 5
-const _SECONDS_FOR_ORDER: float = 15.0
 const LOW_TIME_THRESHOLD: float = 5.0
+
+const _ORDERS_PER_DAY: Array[int] =                                  [1,    3,    6,    6,    15,   20,   20,   20,   20,   20  ]
+const _SECONDS_FOR_ORDER: Array[float] =                             [30.0, 17.0, 15.0, 20.0, 13.0, 20.0, 15.0, 20.0, 25.0, 15.0]
+const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,    2,    -1,   3,    -1,   4,    -1,   3,    4,    -1  ]
 
 var _cocktail_pool: Array[Cocktail] = []
 var _orders: Array[Order] = [Order.new(), Order.new(), Order.new()]
@@ -48,16 +48,23 @@ func _process(delta: float) -> void:
 
 func start_day() -> void:
 	# add a win screen after a set amount of days
-	await _introduce_cocktail(_expand_cocktail_pool())
+	if _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_day] != -1:
+		await _introduce_cocktail(_expand_cocktail_pool())
 	_orders_fullfilled = 0
 	
-	for order in _orders:
-		_refresh_order(order)
-	_cocktail_orders_display.update_orders(_orders)
+	if _day == 0:
+		# tutorial day
+		_refresh_order(_orders[1])
+		_cocktail_orders_display.update_orders(_orders)
+	else:
+		# normal day
+		for order in _orders:
+			_refresh_order(order)
+		_cocktail_orders_display.update_orders(_orders)
 
 func _refresh_order(order: Order):
 	order.cocktail = _cocktail_pool.pick_random()
-	order.timer.start(_SECONDS_FOR_ORDER)
+	order.timer.start(_SECONDS_FOR_ORDER[_day])
 
 func _order_selected(order: Order) -> void:
 	if _arrays_have_same_content(order.cocktail.ingredients, _ingredient_table.get_selected_ingredients()):
@@ -70,11 +77,11 @@ func _order_selected(order: Order) -> void:
 func _fullfill_order(order: Order) -> void:
 	order.timer.stop()
 	_orders_fullfilled += 1
-	if _orders_fullfilled >= _ORDERS_PER_DAY:
+	if _orders_fullfilled >= _ORDERS_PER_DAY[_day]:
 		_day += 1
 		start_day()
 	else:
-		if not _orders_fullfilled + _ORDERS_AT_A_TIME > _ORDERS_PER_DAY:
+		if not _orders_fullfilled + _ORDERS_AT_A_TIME > _ORDERS_PER_DAY[_day]:
 			_refresh_order(order)
 		else:
 			order.cocktail = null
@@ -82,7 +89,8 @@ func _fullfill_order(order: Order) -> void:
 	# give feedback to player
 
 func _expand_cocktail_pool() -> Cocktail:
-	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_cocktail_pool.size()]
+	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_day]
+	if ingredient_amount == -1: return
 	var cocktails := Cocktail.get_cocktails(ingredient_amount)
 	var qualifying_cocktails: Array[Cocktail] = []
 	for cocktail in cocktails:

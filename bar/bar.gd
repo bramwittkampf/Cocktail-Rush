@@ -20,6 +20,7 @@ func _ready():
 	start_day()
 
 func start_day() -> void:
+	# add a win screen after a set amount of days
 	await _introduce_cocktail(_expand_cocktail_pool())
 	_orders_fullfilled = 0
 	
@@ -37,6 +38,7 @@ func _order_selected(order: Order) -> void:
 func _fullfill_order(order: Order) -> void:
 	_orders_fullfilled += 1
 	if _orders_fullfilled >= _ORDERS_PER_DAY:
+		_day += 1
 		start_day()
 	else:
 		if not _orders_fullfilled + _ORDERS_AT_A_TIME > _ORDERS_PER_DAY:

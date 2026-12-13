@@ -8,13 +8,13 @@ var _cocktail_order_amount: int
 
 @onready var _ingredient_table := %IngredientTable
 @onready var _cocktail_orders_display := %CocktailOrdersDisplay
+@onready var _cocktail_introduction_screen := %CocktailIntroductionScreen
 
 func _ready():
 	_cocktail_orders_display.order_selected.connect(_fullfil_order)
 	
-	_expand_cocktail_pool()
-	_expand_cocktail_pool()
-	_expand_cocktail_pool()
+	await _introduce_cocktail(_expand_cocktail_pool())
+	
 	_cocktail_order_amount = 3
 	_populate_cocktail_orders()
 	_cocktail_orders_display.update_orders(_cocktail_orders)
@@ -58,3 +58,8 @@ func _populate_cocktail_orders():
 	if missing_orders <= 0: return
 	for i in range(missing_orders):
 		_cocktail_orders.append(_cocktail_pool.pick_random())
+
+func _introduce_cocktail(cocktail: Cocktail) -> void:
+	_cocktail_introduction_screen.cocktail = cocktail
+	_cocktail_introduction_screen.visible = true
+	await _cocktail_introduction_screen.closed

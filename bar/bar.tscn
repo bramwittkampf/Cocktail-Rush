@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://cjcnfg1lvets2"]
 
 [ext_resource type="Script" uid="uid://bwmddilny6t0s" path="res://bar/bar.gd" id="1_045cd"]
+[ext_resource type="PackedScene" uid="uid://dqdo2cfysman2" path="res://cocktail_introduction_screen/cocktail_introduction_screen.tscn" id="2_87x54"]
 [ext_resource type="Script" uid="uid://ibym2ht2ax15" path="res://ingredient_table/ingredient_table.gd" id="2_166mq"]
 [ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://cocktail_order_display/cocktail_orders_display.gd" id="3_166mq"]
+[ext_resource type="Resource" uid="uid://c6vleytns7bn8" path="res://assets/cocktails/definitions/pink_senorita.tres" id="3_e4x6f"]
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
 [ext_resource type="Texture2D" uid="uid://bkkss7b7i2c5g" path="res://assets/bar.png" id="4_a7gu8"]
 [ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]
@@ -10,29 +12,6 @@
 
 [node name="Bar" type="Node2D" unique_id=387816035]
 script = ExtResource("1_045cd")
-
-[node name="IngredientTable" type="GridContainer" parent="." unique_id=1260911879]
-unique_name_in_owner = true
-z_index = 1
-offset_left = 78.0
-offset_top = 23.0
-offset_right = 78.0
-offset_bottom = 23.0
-theme_override_constants/h_separation = 0
-theme_override_constants/v_separation = 3
-columns = 7
-script = ExtResource("2_166mq")
-
-[node name="CocktailOrdersDisplay" type="HBoxContainer" parent="." unique_id=1572492630]
-unique_name_in_owner = true
-z_index = 10
-offset_left = 75.0
-offset_top = 75.0
-offset_right = 75.0
-offset_bottom = 75.0
-theme_override_constants/separation = 25
-script = ExtResource("3_166mq")
-metadata/_custom_type_script = "uid://cjfqppwgbjprk"
 
 [node name="Background" type="Node" parent="." unique_id=1148085977]
 
@@ -74,3 +53,36 @@ z_index = 3
 position = Vector2(140, 102)
 texture = ExtResource("7_nngoq")
 centered = false
+
+[node name="IngredientTable" type="GridContainer" parent="." unique_id=1260911879]
+unique_name_in_owner = true
+z_index = 1
+offset_left = 78.0
+offset_top = 23.0
+offset_right = 78.0
+offset_bottom = 23.0
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 3
+columns = 7
+script = ExtResource("2_166mq")
+
+[node name="CocktailOrdersDisplay" type="HBoxContainer" parent="." unique_id=1572492630]
+unique_name_in_owner = true
+z_index = 10
+offset_left = 75.0
+offset_top = 75.0
+offset_right = 75.0
+offset_bottom = 75.0
+theme_override_constants/separation = 25
+script = ExtResource("3_166mq")
+metadata/_custom_type_script = "uid://cjfqppwgbjprk"
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=87641944]
+offset_right = 240.0
+offset_bottom = 135.0
+
+[node name="CocktailIntroductionScreen" parent="CenterContainer" unique_id=831376067 instance=ExtResource("2_87x54")]
+unique_name_in_owner = true
+z_index = 100
+layout_mode = 2
+cocktail = ExtResource("3_e4x6f")

@@ -7,7 +7,7 @@
 
 [resource]
 script = ExtResource("2_sjm3t")
+ingredients = Array[ExtResource("1_5u4ht")]([ExtResource("2_b0fsb"), ExtResource("3_vpp0u")])
 name = "Screwdriver"
 image_path = "uid://ckja5fapb7sgb"
-ingredients = Array[ExtResource("1_5u4ht")]([ExtResource("2_b0fsb"), ExtResource("3_vpp0u")])
 metadata/_custom_type_script = "uid://2t6rt0uhke2n"

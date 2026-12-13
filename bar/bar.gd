@@ -60,7 +60,7 @@ func _refresh_order(order: Order):
 	order.timer.start(_SECONDS_FOR_ORDER)
 
 func _order_selected(order: Order) -> void:
-	if Ingredient.do_ingredients_match(order.cocktail.ingredients, _ingredient_table.get_selected_ingredients()):
+	if _arrays_have_same_content(order.cocktail.ingredients, _ingredient_table.get_selected_ingredients()):
 		_drinking_sound.play()
 		_fullfill_order(order)
 	else:
@@ -116,3 +116,10 @@ func _game_over() -> void:
 	_darkness_overlay.visible = true
 	_ingredient_table.visible = false
 	_cocktail_orders_display.visible = false
+
+func _arrays_have_same_content(a1, a2):
+	if a1.size() != a2.size(): return false
+	for item in a1:
+		if !a2.has(item): return false
+		if a1.count(item) != a2.count(item): return false
+	return true

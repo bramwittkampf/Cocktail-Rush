@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://cjxeht1vfeu00" path="res://assets/stool.png" id="7_nngoq"]
 [ext_resource type="AudioStream" uid="uid://cxsnis8jo67er" path="res://assets/drinking.mp3" id="9_ruw3y"]
 [ext_resource type="AudioStream" uid="uid://dw5q6vc7pmp8c" path="res://assets/low_time.mp3" id="10_u88km"]
+[ext_resource type="AudioStream" uid="uid://bwecw5duudekk" path="res://assets/jazz.mp3" id="11_fj246"]
 
 [node name="Bar" type="Node2D" unique_id=387816035]
 script = ExtResource("1_045cd")
@@ -106,6 +107,12 @@ visible = false
 z_index = 10
 
 [node name="Sounds" type="Node" parent="." unique_id=1523471899]
+
+[node name="JazzSound" type="AudioStreamPlayer" parent="Sounds" unique_id=1448127113]
+stream = ExtResource("11_fj246")
+volume_db = -10.0
+autoplay = true
+parameters/looping = false
 
 [node name="LowTimeSound" type="AudioStreamPlayer" parent="Sounds" unique_id=528680521]
 unique_name_in_owner = true

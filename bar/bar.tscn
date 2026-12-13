@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
 [ext_resource type="Texture2D" uid="uid://bkkss7b7i2c5g" path="res://assets/bar.png" id="4_a7gu8"]
 [ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]
+[ext_resource type="Texture2D" uid="uid://cjxeht1vfeu00" path="res://assets/stool.png" id="7_nngoq"]
 
 [node name="Bar" type="Node2D" unique_id=387816035]
 script = ExtResource("1_045cd")
@@ -61,4 +62,22 @@ centered = false
 [node name="Shelf2" type="Sprite2D" parent="Background" unique_id=1428869238]
 position = Vector2(77, 70)
 texture = ExtResource("4_40tqi")
+centered = false
+
+[node name="Stool" type="Sprite2D" parent="Background" unique_id=670940479]
+z_index = 3
+position = Vector2(77, 118)
+texture = ExtResource("7_nngoq")
+centered = false
+
+[node name="Stool2" type="Sprite2D" parent="Background" unique_id=16913995]
+z_index = 3
+position = Vector2(108, 118)
+texture = ExtResource("7_nngoq")
+centered = false
+
+[node name="Stool3" type="Sprite2D" parent="Background" unique_id=2132386034]
+z_index = 3
+position = Vector2(140, 118)
+texture = ExtResource("7_nngoq")
 centered = false

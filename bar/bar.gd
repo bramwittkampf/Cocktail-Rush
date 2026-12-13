@@ -7,6 +7,7 @@ const LOW_TIME_THRESHOLD: float = 5.0
 const _ORDERS_PER_DAY: Array[int] =                                  [1,    3,    6,    6,    15,   20,   20,   20,   20,   20  ]
 const _SECONDS_FOR_ORDER: Array[float] =                             [30.0, 17.0, 15.0, 20.0, 13.0, 20.0, 15.0, 20.0, 25.0, 15.0]
 const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,    2,    -1,   3,    -1,   4,    -1,   3,    4,    -1  ]
+const _MAX_DAYS: int = 10
 
 var _cocktail_pool: Array[Cocktail] = []
 var _orders: Array[Order] = [Order.new(), Order.new(), Order.new()]
@@ -20,6 +21,7 @@ var _orders_fullfilled: int = 0
 @onready var _drinking_sound := %DrinkingSound
 @onready var _timers := %Timers
 @onready var _game_over_graffiti := %GameOverGraffiti
+@onready var _you_win_graffiti := %YouWinGraffiti
 @onready var _darkness_overlay := %DarknessOverlay
 @onready var _low_time_sound := %LowTimeSound
 
@@ -47,7 +49,10 @@ func _process(delta: float) -> void:
 		_low_time_sound.stop()
 
 func start_day() -> void:
-	# add a win screen after a set amount of days
+	if _day >= _MAX_DAYS:
+		_win()
+		return
+	
 	if _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_day] != -1:
 		await _introduce_cocktail(_expand_cocktail_pool())
 	_orders_fullfilled = 0
@@ -117,13 +122,20 @@ func _introduce_cocktail(cocktail: Cocktail) -> void:
 	_cocktail_introduction_screen.visible = true
 	await _cocktail_introduction_screen.closed
 
+func _win() -> void:
+	_you_win_graffiti.visible = true
+	_game_end()
+
 func _game_over() -> void:
+	_game_over_graffiti.visible = true
+	_game_end()
+
+func _game_end():
 	for order in _orders:
 		order.timer.stop()
-	_game_over_graffiti.visible = true
-	_darkness_overlay.visible = true
 	_ingredient_table.visible = false
 	_cocktail_orders_display.visible = false
+	_darkness_overlay.visible = true
 
 func _arrays_have_same_content(a1, a2):
 	if a1.size() != a2.size(): return false

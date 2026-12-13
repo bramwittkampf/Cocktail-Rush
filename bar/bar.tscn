@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://bkkss7b7i2c5g" path="res://assets/bar.png" id="4_a7gu8"]
 [ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]
 [ext_resource type="Texture2D" uid="uid://3yg7ejickrrm" path="res://assets/game_over_graffiti.png" id="6_psn7g"]
+[ext_resource type="Texture2D" uid="uid://c5emc8u761rky" path="res://assets/you_win_graffiti.png" id="7_g8ry5"]
 [ext_resource type="Texture2D" uid="uid://cjxeht1vfeu00" path="res://assets/stool.png" id="7_nngoq"]
 [ext_resource type="AudioStream" uid="uid://cxsnis8jo67er" path="res://assets/drinking.mp3" id="9_ruw3y"]
 [ext_resource type="AudioStream" uid="uid://dw5q6vc7pmp8c" path="res://assets/low_time.mp3" id="10_u88km"]
@@ -62,6 +63,13 @@ unique_name_in_owner = true
 visible = false
 position = Vector2(20, 37)
 texture = ExtResource("6_psn7g")
+centered = false
+
+[node name="YouWinGraffiti" type="Sprite2D" parent="Background" unique_id=1424459310]
+unique_name_in_owner = true
+visible = false
+position = Vector2(24, 37)
+texture = ExtResource("7_g8ry5")
 centered = false
 
 [node name="IngredientTable" type="GridContainer" parent="." unique_id=1260911879]

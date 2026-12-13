@@ -34,14 +34,6 @@ theme_override_constants/separation = 25
 script = ExtResource("3_166mq")
 metadata/_custom_type_script = "uid://cjfqppwgbjprk"
 
-[node name="SubmitButton" type="Button" parent="." unique_id=1269098876]
-unique_name_in_owner = true
-offset_left = 21.0
-offset_top = 112.0
-offset_right = 83.0
-offset_bottom = 143.0
-text = "submit"
-
 [node name="Background" type="Node" parent="." unique_id=1148085977]
 
 [node name="Bar" type="Sprite2D" parent="Background" unique_id=895432425]

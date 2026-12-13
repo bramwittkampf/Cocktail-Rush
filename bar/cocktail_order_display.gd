@@ -1,7 +1,7 @@
 class_name CocktailOrderDisplay
 extends Node
 
-@onready var _texture_rect := %TextureRect
+signal selected
 
 @export var cocktail: Cocktail:
 	set(value):
@@ -9,7 +9,11 @@ extends Node
 		if is_node_ready():
 			_update_image()
 
+@onready var _button := %Button
+@onready var _texture_rect := %TextureRect
+
 func _ready():
+	_button.pressed.connect(func(): selected.emit())
 	_update_image()
 
 func _update_image() -> void:

@@ -2,8 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bku0w0np1xtnv" path="res://bar/cocktail_order_display.gd" id="1_h3vcq"]
 
-[node name="CocktailOrderDisplay" type="Control" unique_id=245237492]
-layout_mode = 3
+[node name="CocktailOrderDisplay" type="MarginContainer" unique_id=1174642391]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -15,4 +14,8 @@ script = ExtResource("1_h3vcq")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=726426559]
 unique_name_in_owner = true
-layout_mode = 0
+layout_mode = 2
+
+[node name="Button" type="Button" parent="." unique_id=1832361484]
+unique_name_in_owner = true
+layout_mode = 2

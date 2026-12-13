@@ -1,6 +1,6 @@
 extends Node2D
 
-const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3,3,4]
+const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3]
 
 var _cocktail_pool: Array[Cocktail]
 var _cocktail_orders: Array[Cocktail]
@@ -11,32 +11,30 @@ var _cocktail_order_amount: int
 @onready var _submit_button := %SubmitButton
 
 func _ready():
-	_submit_button.pressed.connect(func(): _sumbit_cocktail(Cocktail.get_cocktail_from_ingredients(_ingredient_table.get_selected_ingredients())))
+	_cocktail_orders_display.order_selected.connect(_fullfil_order)
 	
 	_expand_cocktail_pool()
 	_expand_cocktail_pool()
 	_expand_cocktail_pool()
-	_expand_cocktail_pool()
-	_expand_cocktail_pool()
-	_cocktail_order_amount = 5
+	_cocktail_order_amount = 3
 	_populate_cocktail_orders()
 	_cocktail_orders_display.update_orders(_cocktail_orders)
 
-func _sumbit_cocktail(cocktail: Cocktail):
-	if _cocktail_orders.is_empty(): return
+func _fullfil_order(index: int):
+	if _cocktail_orders.size()-1 < index: return
 	
-	var index = _cocktail_orders.find(cocktail)
-	if index != -1:
-		_remove_cocktail_order(index)
+	var order = _cocktail_orders[index]
+	if Ingredient.do_ingredients_match(order.ingredients, _ingredient_table.get_selected_ingredients()):
+		_cocktail_orders[index] = _cocktail_pool.pick_random()
+		_cocktail_orders_display.update_orders(_cocktail_orders)
 		# give feedback to player
 	else:
-		# give feedback to player
-		pass
+		pass # give feedback to player
 
 func _expand_cocktail_pool() -> Cocktail:
 	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_cocktail_pool.size()]
 	var qualifying_cocktails := Cocktail.get_cocktails(ingredient_amount)
-	var cocktail = qualifying_cocktails.pick_random()
+	var cocktail = qualifying_cocktails.pick_random() # fix cocktails already in pool being picked
 	_add_cocktail_to_pool(cocktail)
 	return cocktail
 
@@ -47,11 +45,6 @@ func _add_cocktail_to_pool(cocktail: Cocktail):
 	for ingredient in cocktail.ingredients:
 		if not ingredient_table_ingredients.has(ingredient):
 			_ingredient_table.add_ingredient(ingredient)
-
-func _remove_cocktail_order(index: int) -> void:
-	_cocktail_orders.remove_at(index)
-	_populate_cocktail_orders()
-	_cocktail_orders_display.update_orders(_cocktail_orders)
 
 func _populate_cocktail_orders():
 	var missing_orders = _cocktail_order_amount - _cocktail_orders.size()

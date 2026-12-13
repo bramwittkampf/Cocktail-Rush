@@ -30,7 +30,6 @@ func _ready():
 	_button.mouse_exited.connect(_on_button_mouse_exited)
 	
 func _on_button_mouse_entered() -> void:
-	print("")
 	_texture_rect.material.set_shader_parameter("width", 1.0)
 
 func _on_button_mouse_exited() -> void:

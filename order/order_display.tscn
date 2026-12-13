@@ -2,6 +2,16 @@
 
 [ext_resource type="Script" uid="uid://bku0w0np1xtnv" path="res://order/order_display.gd" id="1_ua2jg"]
 [ext_resource type="Texture2D" uid="uid://cnxblhlqqs67f" path="res://assets/circle.png" id="2_h0gp2"]
+[ext_resource type="Shader" uid="uid://dov68rae4uw67" path="res://assets/outline.gdshader" id="3_0uqon"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h0gp2"]
+shader = ExtResource("3_0uqon")
+shader_parameter/color = Color(1, 1, 1, 1)
+shader_parameter/width = 0.0
+shader_parameter/pattern = 0
+shader_parameter/inside = false
+shader_parameter/add_margins = false
+shader_parameter/number_of_images = Vector2(1, 1)
 
 [sub_resource type="Animation" id="Animation_h0gp2"]
 length = 0.001
@@ -63,6 +73,7 @@ layout_mode = 2
 
 [node name="TextureRect" type="TextureRect" parent="CenterContainer" unique_id=726426559]
 unique_name_in_owner = true
+material = SubResource("ShaderMaterial_h0gp2")
 layout_mode = 2
 
 [node name="Button" type="Button" parent="." unique_id=1832361484]

@@ -16,7 +16,10 @@ var order: Order:
 @onready var _animation_player := %AnimationPlayer
 
 func _ready():
+	_texture_rect.material = _texture_rect.material.duplicate()
 	_button.pressed.connect(func(): selected.emit())
+	_button.mouse_entered.connect(_on_button_mouse_entered)
+	_button.mouse_exited.connect(_on_button_mouse_exited)
 	_update_image()
 	_update_progress_bar()
 
@@ -40,3 +43,9 @@ func _update_image() -> void:
 		_texture_rect.texture = load(order.cocktail.image_path)
 		_button.disabled = false
 		modulate = Color.from_rgba8(255,255,255,255)
+
+func _on_button_mouse_entered() -> void:
+	_texture_rect.material.set_shader_parameter("width", 1.0)
+
+func _on_button_mouse_exited() -> void:
+	_texture_rect.material.set_shader_parameter("width", 0.0)

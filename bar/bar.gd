@@ -13,6 +13,8 @@ var _orders_fullfilled: int = 0
 @onready var _ingredient_table := %IngredientTable
 @onready var _cocktail_orders_display := %CocktailOrdersDisplay
 @onready var _cocktail_introduction_screen := %CocktailIntroductionScreen
+@onready var _mistake_sound := %MistakeSound
+@onready var _drinking_sound := %DrinkingSound
 
 func _ready():
 	_cocktail_orders_display.order_selected.connect(_order_selected)
@@ -30,9 +32,10 @@ func start_day() -> void:
 
 func _order_selected(order: Order) -> void:
 	if Ingredient.do_ingredients_match(order.cocktail.ingredients, _ingredient_table.get_selected_ingredients()):
+		_drinking_sound.play()
 		_fullfill_order(order)
 	else:
-		pass # give feedback to player
+		_mistake_sound.play()
 	_ingredient_table.unselect_all()
 
 func _fullfill_order(order: Order) -> void:

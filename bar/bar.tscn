@@ -3,11 +3,13 @@
 [ext_resource type="Script" uid="uid://bwmddilny6t0s" path="res://bar/bar.gd" id="1_045cd"]
 [ext_resource type="PackedScene" uid="uid://dqdo2cfysman2" path="res://cocktail_introduction_screen/cocktail_introduction_screen.tscn" id="2_87x54"]
 [ext_resource type="Script" uid="uid://ibym2ht2ax15" path="res://ingredient_table/ingredient_table.gd" id="2_166mq"]
+[ext_resource type="AudioStream" uid="uid://bw4ko8e6fijto" path="res://assets/mistake.mp3" id="2_e4x6f"]
 [ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://order/orders_display.gd" id="3_166mq"]
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
 [ext_resource type="Texture2D" uid="uid://bkkss7b7i2c5g" path="res://assets/bar.png" id="4_a7gu8"]
 [ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]
 [ext_resource type="Texture2D" uid="uid://cjxeht1vfeu00" path="res://assets/stool.png" id="7_nngoq"]
+[ext_resource type="AudioStream" uid="uid://cxsnis8jo67er" path="res://assets/drinking.mp3" id="9_ruw3y"]
 
 [node name="Bar" type="Node2D" unique_id=387816035]
 script = ExtResource("1_045cd")
@@ -78,3 +80,15 @@ script = ExtResource("3_166mq")
 [node name="CocktailIntroductionScreen" parent="." unique_id=67744199 instance=ExtResource("2_87x54")]
 unique_name_in_owner = true
 z_index = 10
+
+[node name="Sounds" type="Node" parent="." unique_id=1523471899]
+
+[node name="DrinkingSound" type="AudioStreamPlayer" parent="Sounds" unique_id=2091439945]
+unique_name_in_owner = true
+stream = ExtResource("9_ruw3y")
+volume_db = -8.0
+
+[node name="MistakeSound" type="AudioStreamPlayer" parent="Sounds" unique_id=401116006]
+unique_name_in_owner = true
+stream = ExtResource("2_e4x6f")
+volume_db = -13.0

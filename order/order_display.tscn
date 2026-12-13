@@ -83,5 +83,4 @@ layout_mode = 2
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1812538965]
 unique_name_in_owner = true
-active = false
 libraries/ = SubResource("AnimationLibrary_hb82r")

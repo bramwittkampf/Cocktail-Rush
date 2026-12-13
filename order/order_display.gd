@@ -25,9 +25,13 @@ func _ready():
 
 func _process(delta: float) -> void:
 	_progress_bar.value = order.timer.time_left
-	if order.timer.time_left < Bar.LOW_TIME_THRESHOLD:
+	var low_on_time = order.timer.time_left < Bar.LOW_TIME_THRESHOLD
+	if low_on_time:
 		if not _animation_player.is_playing():
 			_animation_player.play("time_low")
+	else:
+		if _animation_player.is_playing():
+			_animation_player.play("RESET")
 
 func _update_progress_bar() -> void:
 	_progress_bar.max_value = order.timer.wait_time

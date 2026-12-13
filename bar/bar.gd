@@ -1,3 +1,4 @@
+class_name Bar
 extends Node2D
 
 const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3]
@@ -5,6 +6,7 @@ const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3]
 const _ORDERS_AT_A_TIME: int = 3
 const _ORDERS_PER_DAY: int = 5
 const _SECONDS_FOR_ORDER: float = 15.0
+const LOW_TIME_THRESHOLD: float = 5.0
 
 var _cocktail_pool: Array[Cocktail] = []
 var _orders: Array[Order] = [Order.new(), Order.new(), Order.new()]
@@ -19,6 +21,7 @@ var _orders_fullfilled: int = 0
 @onready var _timers := %Timers
 @onready var _game_over_graffiti := %GameOverGraffiti
 @onready var _darkness_overlay := %DarknessOverlay
+@onready var _low_time_sound := %LowTimeSound
 
 func _ready():
 	_cocktail_orders_display.order_selected.connect(_order_selected)
@@ -29,6 +32,14 @@ func _ready():
 		)
 	
 	start_day()
+
+func _process(delta: float) -> void:
+	for order in _orders:
+		var timer = order.timer
+		if not timer.is_stopped():
+			if timer.time_left < LOW_TIME_THRESHOLD:
+				if not _low_time_sound.playing:
+					_low_time_sound.play()
 
 func start_day() -> void:
 	# add a win screen after a set amount of days

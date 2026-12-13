@@ -13,6 +13,7 @@ var order: Order:
 @onready var _button := %Button
 @onready var _texture_rect := %TextureRect
 @onready var _progress_bar := %ProgressBar
+@onready var _animation_player := %AnimationPlayer
 
 func _ready():
 	_button.pressed.connect(func(): selected.emit())
@@ -21,6 +22,9 @@ func _ready():
 
 func _process(delta: float) -> void:
 	_progress_bar.value = order.timer.time_left
+	if order.timer.time_left < Bar.LOW_TIME_THRESHOLD:
+		if not _animation_player.is_playing():
+			_animation_player.play("time_low")
 
 func _update_progress_bar() -> void:
 	print("updating progress bar")

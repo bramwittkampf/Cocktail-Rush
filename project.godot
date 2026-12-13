@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="The MFG Gambler's Jam"
+config/name="Cocktail Mixing Game"
 run/main_scene="uid://cjcnfg1lvets2"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"

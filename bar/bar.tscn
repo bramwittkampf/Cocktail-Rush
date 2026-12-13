@@ -31,12 +31,18 @@ centered = false
 
 [node name="Shelf" type="Sprite2D" parent="Background" unique_id=1879631564]
 z_index = 2
-position = Vector2(77, 33)
+position = Vector2(77, 13)
 texture = ExtResource("4_40tqi")
 centered = false
 
 [node name="Shelf2" type="Sprite2D" parent="Background" unique_id=1428869238]
-position = Vector2(77, 54)
+position = Vector2(77, 34)
+rotation = -0.0052648014
+texture = ExtResource("4_40tqi")
+centered = false
+
+[node name="Shelf3" type="Sprite2D" parent="Background" unique_id=57835677]
+position = Vector2(77, 56)
 texture = ExtResource("4_40tqi")
 centered = false
 
@@ -76,9 +82,9 @@ centered = false
 unique_name_in_owner = true
 z_index = 1
 offset_left = 78.0
-offset_top = 23.0
+offset_top = 3.0
 offset_right = 78.0
-offset_bottom = 23.0
+offset_bottom = 3.0
 theme_override_constants/h_separation = 0
 theme_override_constants/v_separation = 3
 columns = 7

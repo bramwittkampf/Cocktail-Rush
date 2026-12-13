@@ -91,7 +91,6 @@ func _fullfill_order(order: Order) -> void:
 		else:
 			order.cocktail = null
 		_cocktail_orders_display.update_orders(_orders)
-	# give feedback to player
 
 func _expand_cocktail_pool() -> Cocktail:
 	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_day]

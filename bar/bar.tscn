@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bwmddilny6t0s" path="res://bar/bar.gd" id="1_045cd"]
 [ext_resource type="PackedScene" uid="uid://dqdo2cfysman2" path="res://cocktail_introduction_screen/cocktail_introduction_screen.tscn" id="2_87x54"]
 [ext_resource type="Script" uid="uid://ibym2ht2ax15" path="res://ingredient_table/ingredient_table.gd" id="2_166mq"]
-[ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://cocktail_order_display/cocktail_orders_display.gd" id="3_166mq"]
+[ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://order/orders_display.gd" id="3_166mq"]
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
 [ext_resource type="Texture2D" uid="uid://bkkss7b7i2c5g" path="res://assets/bar.png" id="4_a7gu8"]
 [ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]
@@ -74,7 +74,6 @@ offset_right = 75.0
 offset_bottom = 75.0
 theme_override_constants/separation = 25
 script = ExtResource("3_166mq")
-metadata/_custom_type_script = "uid://cjfqppwgbjprk"
 
 [node name="CocktailIntroductionScreen" parent="." unique_id=67744199 instance=ExtResource("2_87x54")]
 unique_name_in_owner = true

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://ce0cfpus6ckg6"]
 
-[ext_resource type="Script" uid="uid://bku0w0np1xtnv" path="res://cocktail_order_display/cocktail_order_display.gd" id="1_h3vcq"]
+[ext_resource type="Script" uid="uid://bku0w0np1xtnv" path="res://order/order_display.gd" id="1_ua2jg"]
 
-[node name="CocktailOrderDisplay" type="MarginContainer" unique_id=1174642391]
+[node name="OrderDisplay" type="MarginContainer" unique_id=1174642391]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -10,7 +10,7 @@ offset_right = -240.0
 offset_bottom = -135.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_h3vcq")
+script = ExtResource("1_ua2jg")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=726426559]
 unique_name_in_owner = true

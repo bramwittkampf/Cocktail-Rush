@@ -2,33 +2,48 @@ extends Node2D
 
 const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3]
 
-var _cocktail_pool: Array[Cocktail]
-var _cocktail_orders: Array[Cocktail]
-var _cocktail_order_amount: int
+const _ORDERS_AT_A_TIME: int = 3
+const _ORDERS_PER_DAY: int = 5
+
+var _cocktail_pool: Array[Cocktail] = []
+var _orders: Array[Order] = [Order.new(), Order.new(), Order.new()]
+var _day: int = 0
+var _orders_fullfilled: int = 0
 
 @onready var _ingredient_table := %IngredientTable
 @onready var _cocktail_orders_display := %CocktailOrdersDisplay
 @onready var _cocktail_introduction_screen := %CocktailIntroductionScreen
 
 func _ready():
-	_cocktail_orders_display.order_selected.connect(_fullfil_order)
+	_cocktail_orders_display.order_selected.connect(_order_selected)
 	
-	await _introduce_cocktail(_expand_cocktail_pool())
-	
-	_cocktail_order_amount = 3
-	_populate_cocktail_orders()
-	_cocktail_orders_display.update_orders(_cocktail_orders)
+	start_day()
 
-func _fullfil_order(index: int):
-	if _cocktail_orders.size()-1 < index: return
+func start_day() -> void:
+	await _introduce_cocktail(_expand_cocktail_pool())
+	_orders_fullfilled = 0
 	
-	var order = _cocktail_orders[index]
-	if Ingredient.do_ingredients_match(order.ingredients, _ingredient_table.get_selected_ingredients()):
-		_cocktail_orders[index] = _cocktail_pool.pick_random()
-		_cocktail_orders_display.update_orders(_cocktail_orders)
-		# give feedback to player
+	for order in _orders:
+		order.cocktail = _cocktail_pool.pick_random()
+	_cocktail_orders_display.update_orders(_orders)
+
+func _order_selected(order: Order) -> void:
+	if Ingredient.do_ingredients_match(order.cocktail.ingredients, _ingredient_table.get_selected_ingredients()):
+		_fullfill_order(order)
 	else:
 		pass # give feedback to player
+
+func _fullfill_order(order: Order) -> void:
+	_orders_fullfilled += 1
+	if _orders_fullfilled >= _ORDERS_PER_DAY:
+		start_day()
+	else:
+		if not _orders_fullfilled + _ORDERS_AT_A_TIME > _ORDERS_PER_DAY:
+			order.cocktail = _cocktail_pool.pick_random()
+		else:
+			order.cocktail = null
+		_cocktail_orders_display.update_orders(_orders)
+	# give feedback to player
 
 func _expand_cocktail_pool() -> Cocktail:
 	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_cocktail_pool.size()]
@@ -52,12 +67,6 @@ func _add_cocktail_to_pool(cocktail: Cocktail):
 	for ingredient in cocktail.ingredients:
 		if not ingredient_table_ingredients.has(ingredient):
 			_ingredient_table.add_ingredient(ingredient)
-
-func _populate_cocktail_orders():
-	var missing_orders = _cocktail_order_amount - _cocktail_orders.size()
-	if missing_orders <= 0: return
-	for i in range(missing_orders):
-		_cocktail_orders.append(_cocktail_pool.pick_random())
 
 func _introduce_cocktail(cocktail: Cocktail) -> void:
 	_cocktail_introduction_screen.cocktail = cocktail

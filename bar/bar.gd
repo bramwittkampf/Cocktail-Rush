@@ -57,7 +57,7 @@ func _expand_cocktail_pool() -> Cocktail:
 	if qualifying_cocktails.size() == 0:
 		push_error("no qualifying cocktails to expand pool")
 		return null
-	var cocktail = qualifying_cocktails.pick_random() # fix cocktails already in pool being picked
+	var cocktail = qualifying_cocktails.pick_random()
 	_add_cocktail_to_pool(cocktail)
 	return cocktail
 

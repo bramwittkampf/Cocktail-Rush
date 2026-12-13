@@ -8,7 +8,6 @@ var _cocktail_order_amount: int
 
 @onready var _ingredient_table := %IngredientTable
 @onready var _cocktail_orders_display := %CocktailOrdersDisplay
-@onready var _submit_button := %SubmitButton
 
 func _ready():
 	_cocktail_orders_display.order_selected.connect(_fullfil_order)
@@ -33,7 +32,15 @@ func _fullfil_order(index: int):
 
 func _expand_cocktail_pool() -> Cocktail:
 	var ingredient_amount := _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER[_cocktail_pool.size()]
-	var qualifying_cocktails := Cocktail.get_cocktails(ingredient_amount)
+	var cocktails := Cocktail.get_cocktails(ingredient_amount)
+	var qualifying_cocktails: Array[Cocktail] = []
+	for cocktail in cocktails:
+		if not _cocktail_pool.has(cocktail):
+			qualifying_cocktails.append(cocktail)
+	
+	if qualifying_cocktails.size() == 0:
+		push_error("no qualifying cocktails to expand pool")
+		return null
 	var cocktail = qualifying_cocktails.pick_random() # fix cocktails already in pool being picked
 	_add_cocktail_to_pool(cocktail)
 	return cocktail

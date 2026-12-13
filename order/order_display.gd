@@ -30,7 +30,6 @@ func _process(delta: float) -> void:
 			_animation_player.play("time_low")
 
 func _update_progress_bar() -> void:
-	print("updating progress bar")
 	_progress_bar.max_value = order.timer.wait_time
 
 func _update_image() -> void:

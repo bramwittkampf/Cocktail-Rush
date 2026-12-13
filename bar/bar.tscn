@@ -83,6 +83,7 @@ offset_bottom = 135.0
 
 [node name="CocktailIntroductionScreen" parent="CenterContainer" unique_id=831376067 instance=ExtResource("2_87x54")]
 unique_name_in_owner = true
+visible = false
 z_index = 100
 layout_mode = 2
 cocktail = ExtResource("3_e4x6f")

@@ -3,7 +3,7 @@ extends HBoxContainer
 
 signal order_selected(index: int)
 
-const _COCKTAIL_ORDER_DISPLAY := preload("res://bar/cocktail_order_display.tscn")
+const _COCKTAIL_ORDER_DISPLAY := preload("res://cocktail_order_display/cocktail_order_display.tscn")
 
 var _order_displays: Array[CocktailOrderDisplay] = []
 

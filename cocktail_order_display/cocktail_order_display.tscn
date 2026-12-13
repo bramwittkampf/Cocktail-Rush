@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ce0cfpus6ckg6"]
 
-[ext_resource type="Script" uid="uid://bku0w0np1xtnv" path="res://bar/cocktail_order_display.gd" id="1_h3vcq"]
+[ext_resource type="Script" uid="uid://bku0w0np1xtnv" path="res://cocktail_order_display/cocktail_order_display.gd" id="1_h3vcq"]
 
 [node name="CocktailOrderDisplay" type="MarginContainer" unique_id=1174642391]
 anchors_preset = 15

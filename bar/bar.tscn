@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bwmddilny6t0s" path="res://bar/bar.gd" id="1_045cd"]
 [ext_resource type="Script" uid="uid://ibym2ht2ax15" path="res://ingredient_table/ingredient_table.gd" id="2_166mq"]
-[ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://bar/cocktail_orders_display.gd" id="3_166mq"]
+[ext_resource type="Script" uid="uid://cjfqppwgbjprk" path="res://cocktail_order_display/cocktail_orders_display.gd" id="3_166mq"]
 [ext_resource type="Texture2D" uid="uid://rgvk3wsblpw8" path="res://assets/shelf.png" id="4_40tqi"]
 [ext_resource type="Texture2D" uid="uid://bkkss7b7i2c5g" path="res://assets/bar.png" id="4_a7gu8"]
 [ext_resource type="Texture2D" uid="uid://dvd4ke0je0b5a" path="res://assets/background.png" id="5_ajwn6"]

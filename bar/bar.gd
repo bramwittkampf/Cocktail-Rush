@@ -4,6 +4,7 @@ const _COCKTAIL_POOL_EXPANSION_INGREDIENT_AMOUNT_ORDER: Array[int] = [2,2,3]
 
 const _ORDERS_AT_A_TIME: int = 3
 const _ORDERS_PER_DAY: int = 5
+const _SECONDS_FOR_ORDER: float = 15.0
 
 var _cocktail_pool: Array[Cocktail] = []
 var _orders: Array[Order] = [Order.new(), Order.new(), Order.new()]
@@ -15,9 +16,15 @@ var _orders_fullfilled: int = 0
 @onready var _cocktail_introduction_screen := %CocktailIntroductionScreen
 @onready var _mistake_sound := %MistakeSound
 @onready var _drinking_sound := %DrinkingSound
+@onready var _timers := %Timers
 
 func _ready():
 	_cocktail_orders_display.order_selected.connect(_order_selected)
+	for order in _orders:
+		_timers.add_child(order.timer)
+		order.timer.timeout.connect(func(): 
+			print("failed") # add failure
+		)
 	
 	start_day()
 
@@ -27,8 +34,12 @@ func start_day() -> void:
 	_orders_fullfilled = 0
 	
 	for order in _orders:
-		order.cocktail = _cocktail_pool.pick_random()
+		_refresh_order(order)
 	_cocktail_orders_display.update_orders(_orders)
+
+func _refresh_order(order: Order):
+	order.cocktail = _cocktail_pool.pick_random()
+	order.timer.start(_SECONDS_FOR_ORDER)
 
 func _order_selected(order: Order) -> void:
 	if Ingredient.do_ingredients_match(order.cocktail.ingredients, _ingredient_table.get_selected_ingredients()):
@@ -39,13 +50,14 @@ func _order_selected(order: Order) -> void:
 	_ingredient_table.unselect_all()
 
 func _fullfill_order(order: Order) -> void:
+	order.timer.stop()
 	_orders_fullfilled += 1
 	if _orders_fullfilled >= _ORDERS_PER_DAY:
 		_day += 1
 		start_day()
 	else:
 		if not _orders_fullfilled + _ORDERS_AT_A_TIME > _ORDERS_PER_DAY:
-			order.cocktail = _cocktail_pool.pick_random()
+			_refresh_order(order)
 		else:
 			order.cocktail = null
 		_cocktail_orders_display.update_orders(_orders)

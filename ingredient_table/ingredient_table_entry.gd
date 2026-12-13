@@ -38,4 +38,5 @@ func _on_button_mouse_exited() -> void:
 	_texture_rect.material.set_shader_parameter("width", 0.0)
 
 func _update_image() -> void:
-	_texture_rect.texture.atlas = load(ingredient.image_path)
+	if ingredient != null:
+		_texture_rect.texture.atlas = load(ingredient.image_path)

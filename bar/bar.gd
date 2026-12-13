@@ -113,9 +113,10 @@ func _add_cocktail_to_pool(cocktail: Cocktail):
 	_cocktail_pool.append(cocktail)
 	
 	var ingredient_table_ingredients: Array[Ingredient] = _ingredient_table.get_ingredients()
+	var all_ingredients := Ingredient.get_ingredients()
 	for ingredient in cocktail.ingredients:
 		if not ingredient_table_ingredients.has(ingredient):
-			_ingredient_table.add_ingredient(ingredient)
+			_ingredient_table.set_entry_ingredient(all_ingredients.find(ingredient), ingredient)
 
 func _introduce_cocktail(cocktail: Cocktail) -> void:
 	_cocktail_introduction_screen.cocktail = cocktail
